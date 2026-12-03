@@ -269,7 +269,7 @@ async function renderGuestPage() {
       list.classList.add("hidden");
       document.getElementById("lookupResult").innerHTML =
         `<div class="invitation-result">
-       <div class="result-script">Welcome, ${esc(g.name)}</div>
+       <div class="result-script">Welcome, ${esc(g.name)} !</div>
        ${g.table ? `<div class="invitation-table-label">Your table</div><div class="invitation-table-number">${esc(g.table)}</div>` : `<div class="invitation-table-name">Please see our welcome team for your table assignment.</div>`}
      </div>`;
     } catch (e) {
